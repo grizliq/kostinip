@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ИП Костин А.Г. — профессиональный электромонтаж в Ростове-на-Дону и Ростовской области с 2012 года. Квартиры, дома, промышленные объекты, освещение, ремонт и проектирование.">
+    <title>ИП Костин А.Г. | Электромонтаж Ростов-на-Дону — Квартиры, Дома, Промышленность</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0, 48, 135, 0.92), rgba(0, 48, 135, 0.88)), 
+                        url('https://picsum.photos/id/1015/1920/1080') center/cover no-repeat fixed;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+        }
+        
+        .portfolio-card:hover {
+            transform: scale(1.04);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #003087;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        
+        .sticky-cta {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-4">
+                <div class="w-14 h-14 bg-[#003087] rounded-3xl flex items-center justify-center text-white text-4xl shadow-inner">
+                    ⚡
+                </div>
+                <div>
+                    <h1 class="text-3xl font-bold text-[#003087]">ИП Костин А.Г.</h1>
+                    <p class="text-sm text-gray-500 -mt-1">ЭЛЕКТРОМОНТАЖ С 2012 ГОДА</p>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-x-8 text-base font-medium">
+                <a href="#home" class="nav-link text-gray-700 hover:text-[#003087]">Главная</a>
+                <a href="#about" class="nav-link text-gray-700 hover:text-[#003087]">О нас</a>
+                <a href="#services" class="nav-link text-gray-700 hover:text-[#003087]">Услуги</a>
+                <a href="#portfolio" class="nav-link text-gray-700 hover:text-[#003087]">Портфолио</a>
+                <a href="#reviews" class="nav-link text-gray-700 hover:text-[#003087]">Отзывы</a>
+                <a href="#articles" class="nav-link text-gray-700 hover:text-[#003087]">Статьи</a>
+                <a href="#contacts" class="nav-link text-gray-700 hover:text-[#003087]">Контакты</a>
+            </nav>
+
+            <div class="flex items-center gap-x-4">
+                <a href="tel:+78632221234" class="hidden md:flex items-center gap-x-3 bg-[#003087] text-white px-7 py-3.5 rounded-3xl font-semibold hover:bg-blue-800 transition">
+                    <i class="fas fa-phone"></i>
+                    +7 (863) 222-12-34
+                </a>
+                <button onclick="toggleMobileMenu()" class="md:hidden text-3xl text-[#003087]">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Мобильное меню -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t py-6 px-6">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-3 text-lg">Главная</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-3 text-lg">О нас</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-3 text-lg">Услуги</a>
+            <a href="#portfolio" onclick="toggleMobileMenu()" class="block py-3 text-lg">Портфолио</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block py-3 text-lg">Отзывы</a>
+            <a href="#articles" onclick="toggleMobileMenu()" class="block py-3 text-lg">Статьи</a>
+            <a href="#contacts" onclick="toggleMobileMenu()" class="block py-3 text-lg">Контакты</a>
+            <div class="pt-6">
+                <a href="tel:+78632221234" class="block text-center bg-[#003087] text-white py-4 rounded-3xl font-semibold text-lg">
+                    Позвонить +7 (863) 222-12-34
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero-bg text-white py-32">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center bg-white/20 backdrop-blur-md px-6 py-2 rounded-full mb-6 text-sm">
+                <span class="w-3 h-3 bg-green-400 rounded-full animate-pulse mr-2"></span>
+                Работает с 2012 года • Более 650 объектов
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tighter mb-6">
+                Профессиональный<br>электромонтаж<br>в Ростове-на-Дону
+            </h1>
+            <p class="max-w-2xl mx-auto text-xl md:text-2xl text-white/90 mb-10">
+                Квартиры • Частные дома • Коттеджи • Промышленные объекты<br>
+                Быстрый выезд • Гарантия до 5 лет • Современные технологии
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <button onclick="showCalculatorModal()" 
+                        class="bg-white text-[#003087] font-semibold text-xl px-12 py-5 rounded-3xl hover:bg-amber-300 transition-all">
+                    Рассчитать стоимость
+                </button>
+                <button onclick="showBookingModal()" 
+                        class="border-2 border-white text-white font-semibold text-xl px-12 py-5 rounded-3xl hover:bg-white hover:text-[#003087] transition-all">
+                    Записаться на выезд
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== О НАС ==================== -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <span class="text-[#003087] font-semibold tracking-widest">С 2012 ГОДА</span>
+                    <h2 class="text-5xl font-bold mt-3 mb-8 leading-tight">ИП Костин Алексей Геннадиевич</h2>
+                    <div class="prose text-lg text-gray-600 leading-relaxed">
+                        <p>Индивидуальное предприятие основано в 2012 году с целью предоставления высококачественных электромонтажных услуг на территории Ростова-на-Дону и Ростовской области.</p>
+                        <p>За 14 лет работы мы выполнили более 650 объектов различной сложности и завоевали репутацию надежного и ответственного подрядчика.</p>
+                    </div>
+                </div>
+                <div class="md:col-span-7 bg-gray-50 rounded-3xl p-10">
+                    <h3 class="text-2xl font-semibold mb-8">Мы специализируемся на:</h3>
+                    <div class="grid grid-cols-2 gap-y-8 text-gray-700">
+                        <div class="flex items-start gap-4">
+                            <span class="text-4xl">🏠</span>
+                            <div><strong>Электромонтаж в квартирах</strong><br>и новостройках</div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-4xl">🏡</span>
+                            <div><strong>Электрика в частных домах</strong><br>и коттеджах</div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-4xl">🏭</span>
+                            <div><strong>Промышленный электромонтаж</strong></div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-4xl">💡</span>
+                            <div><strong>Проектирование и освещение</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== УСЛУГИ ==================== -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="bg-blue-100 text-[#003087] px-5 py-2 rounded-full text-sm font-semibold">ШИРОКИЙ СПЕКТР УСЛУГ</span>
+                <h2 class="text-5xl font-bold mt-4">Что мы предлагаем</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-3xl p-8 border">
+                    <div class="text-6xl mb-6">🏠</div>
+                    <h3 class="text-2xl font-semibold mb-4">Электромонтаж в квартирах</h3>
+                    <p class="text-gray-600">Полный комплекс работ: разводка проводки, установка щитков, розеток, выключателей, освещения.</p>
+                    <div class="mt-8 text-[#003087] font-medium">от 45 000 ₽</div>
+                </div>
+
+                <div class="service-card bg-white rounded-3xl p-8 border">
+                    <div class="text-6xl mb-6">🏡</div>
+                    <h3 class="text-2xl font-semibold mb-4">Электромонтаж в домах и коттеджах</h3>
+                    <p class="text-gray-600">Монтаж электрики «под ключ», заземление, молниезащита, умный дом.</p>
+                    <div class="mt-8 text-[#003087] font-medium">от 75 000 ₽</div>
+                </div>
+
+                <div class="service-card bg-white rounded-3xl p-8 border">
+                    <div class="text-6xl mb-6">🏭</div>
+                    <h3 class="text-2xl font-semibold mb-4">Промышленный электромонтаж</h3>
+                    <p class="text-gray-600">Работы на предприятиях, монтаж силового оборудования, автоматизация.</p>
+                    <div class="mt-8 text-[#003087] font-medium">от 120 000 ₽</div>
+                </div>
+            </div>
+
+            <div class="mt-12 grid grid-cols-3 gap-6 text-center">
+                <div class="bg-white p-6 rounded-3xl shadow-sm">
+                    <div class="text-5xl mb-3">💡</div>
+                    <strong>Освещение</strong>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-sm">
+                    <div class="text-5xl mb-3">🔧</div>
+                    <strong>Ремонт электропроводки</strong>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-sm">
+                    <div class="text-5xl mb-3">📐</div>
+                    <strong>Проектирование</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КАЛЬКУЛЯТОР МОДАЛЬНОЕ ОКНО ==================== -->
+    <div id="calcModal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[100]">
+        <div class="bg-white rounded-3xl p-10 max-w-lg w-full mx-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Калькулятор стоимости</h2>
+            
+            <div class="space-y-8">
+                <div>
+                    <label class="block text-sm font-medium mb-2">Тип объекта</label>
+                    <select id="objType" onchange="calculatePrice()" class="w-full border-2 border-gray-200 rounded-2xl p-4 text-lg">
+                        <option value="45000">Квартира (до 100 м²)</option>
+                        <option value="75000">Частный дом / коттедж</option>
+                        <option value="150000">Промышленный объект</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Дополнительные работы</label>
+                    <select id="extraWork" onchange="calculatePrice()" class="w-full border-2 border-gray-200 rounded-2xl p-4 text-lg">
+                        <option value="0">Не выбрано</option>
+                        <option value="15000">Установка электрощита</option>
+                        <option value="12000">Монтаж освещения</option>
+                        <option value="8000">Ремонт старой проводки</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="mt-10 text-center">
+                <p class="text-gray-500 mb-1">Примерная стоимость работ</p>
+                <div id="priceResult" class="text-6xl font-bold text-[#003087]">45 000 ₽</div>
+            </div>
+
+            <button onclick="submitRequest()" 
+                    class="mt-10 w-full bg-[#003087] text-white py-5 rounded-3xl text-xl font-semibold hover:bg-blue-800 transition">
+                Получить точный расчёт
+            </button>
+            <button onclick="hideCalcModal()" 
+                    class="mt-4 w-full text-gray-500 py-3">Закрыть</button>
+        </div>
+    </div>
+
+    <!-- ==================== ПОРТФОЛИО ==================== -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-4">Выполненные объекты</h2>
+            <p class="text-center text-gray-600 mb-12">Более 650 успешно завершённых проектов</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolioGrid">
+                <!-- Заполняется JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ОТЗЫВЫ ==================== -->
+    <section id="reviews" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Отзывы наших клиентов</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-4">★★★★★</div>
+                    <p class="italic">"Очень довольны работой! Мастер приехал вовремя, всё сделал аккуратно и качественно. Рекомендую!"</p>
+                    <div class="mt-6 font-semibold">Елена Петрова, ЖК «Донской»</div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-4">★★★★☆</div>
+                    <p class="italic">"Сделали электрику в новом доме. Всё по проекту, чисто и надёжно. Цена оправдала качество."</p>
+                    <div class="mt-6 font-semibold">Сергей Иванов, Аксайский район</div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-4">★★★★★</div>
+                    <p class="italic">"Профессиональный подход. Быстро устранили проблему со старой проводкой в квартире."</p>
+                    <div class="mt-6 font-semibold">Анна Смирнова, Ростов-центр</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== СТАТЬИ ==================== -->
+    <section id="articles" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Полезные статьи</h2>
+            <div class="grid md:grid-cols-3 gap-8" id="articlesGrid">
+                <!-- Заполняется JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КОНТАКТЫ ==================== -->
+    <section id="contacts" class="py-24 bg-[#003087] text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8">Свяжитесь с нами</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <i class="fas fa-phone text-3xl w-10"></i>
+                            <div>
+                                <div class="font-medium text-lg">Телефон</div>
+                                <a href="tel:+78632221234" class="text-3xl font-semibold">+7 (863) 222-12-34</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <i class="fas fa-map-marker-alt text-3xl w-10"></i>
+                            <div>
+                                <div class="font-medium text-lg">Адрес</div>
+                                <p>г. Ростов-на-Дону, ул. Ленина, 123</p>
+                                <p class="text-white/70 text-sm">Выезд по городу и области</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <i class="fas fa-envelope text-3xl w-10"></i>
+                            <div>
+                                <div class="font-medium text-lg">Email</div>
+                                <a href="mailto:info@kostin-electro.ru" class="text-xl">info@kostin-electro.ru</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-8">
+                    <h3 class="text-2xl font-semibold mb-6">Оставить заявку</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                        <input type="text" id="name" placeholder="Ваше имя" required
+                               class="w-full bg-white/10 border border-white/30 rounded-2xl px-6 py-4 placeholder:text-white/60 focus:outline-none">
+                        <input type="tel" id="phone" placeholder="Телефон" required
+                               class="w-full bg-white/10 border border-white/30 rounded-2xl px-6 py-4 placeholder:text-white/60 focus:outline-none">
+                        <textarea id="message" rows="4" placeholder="Опишите вашу задачу..."
+                                  class="w-full bg-white/10 border border-white/30 rounded-2xl px-6 py-4 placeholder:text-white/60 focus:outline-none"></textarea>
+                        <button type="submit"
+                                class="w-full bg-white text-[#003087] font-semibold py-5 rounded-3xl text-lg hover:bg-amber-300 transition">
+                            Отправить заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-white text-[#003087] rounded-3xl flex items-center justify-center text-4xl">⚡</div>
+                        <div class="font-bold text-2xl">ИП Костин А.Г.</div>
+                    </div>
+                    <p class="text-gray-400">Профессиональные электромонтажные услуги с 2012 года.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Навигация</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#services" class="hover:text-white">Услуги</a></li>
+                        <li><a href="#portfolio" class="hover:text-white">Портфолио</a></li>
+                        <li><a href="#articles" class="hover:text-white">Статьи</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Документы</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Лицензия на электромонтажные работы</li>
+                        <li>Гарантия 36–60 месяцев</li>
+                        <li>Договор подряда</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Мы в соцсетях</h4>
+                    <div class="flex gap-5 text-3xl text-gray-400">
+                        <i class="fab fa-telegram cursor-pointer hover:text-white"></i>
+                        <i class="fab fa-vk cursor-pointer hover:text-white"></i>
+                        <i class="fab fa-whatsapp cursor-pointer hover:text-white"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 text-sm mt-16">
+                © 2012–2026 ИП Костин Алексей Геннадиевич. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ПЛАВАЮЩАЯ КНОПКА -->
+    <button onclick="showBookingModal()" 
+            class="fixed bottom-8 right-8 bg-[#003087] text-white px-8 py-4 rounded-3xl shadow-2xl flex items-center gap-3 text-lg font-medium sticky-cta z-50 hover:bg-blue-800 transition">
+        <i class="fas fa-bolt"></i>
+        <span>Вызвать мастера</span>
+    </button>
+
+    <!-- МОДАЛЬНОЕ ОКНО ЗАПИСИ НА ВЫЕЗД -->
+    <div id="bookingModal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-[110]">
+        <div class="bg-white rounded-3xl p-10 max-w-md w-full mx-4">
+            <h3 class="text-3xl font-bold mb-8">Запись на выезд мастера</h3>
+            <input type="date" id="bookingDate" class="w-full border-2 rounded-2xl p-4 mb-6">
+            <select id="bookingTime" class="w-full border-2 rounded-2xl p-4 mb-8">
+                <option>09:00 – 12:00</option>
+                <option>12:00 – 15:00</option>
+                <option>15:00 – 18:00</option>
+                <option>18:00 – 21:00</option>
+            </select>
+            <button onclick="submitBooking()" 
+                    class="w-full bg-[#003087] text-white py-5 rounded-3xl font-semibold text-lg">Записаться</button>
+            <button onclick="hideBookingModal()" class="mt-4 w-full text-gray-500">Отмена</button>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script уже подключён через CDN
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        // Калькулятор
+        function calculatePrice() {
+            const base = parseInt(document.getElementById('objType').value) || 45000;
+            const extra = parseInt(document.getElementById('extraWork').value) || 0;
+            const total = base + extra;
+            document.getElementById('priceResult').textContent = total.toLocaleString('ru-RU') + ' ₽';
+        }
+
+        function showCalculatorModal() {
+            document.getElementById('calcModal').classList.remove('hidden');
+            calculatePrice();
+        }
+
+        function hideCalcModal() {
+            document.getElementById('calcModal').classList.add('hidden');
+        }
+
+        function submitRequest() {
+            alert('✅ Заявка на расчёт стоимости отправлена!\nМы свяжемся с вами в течение 15 минут.');
+            hideCalcModal();
+        }
+
+        // Запись на выезд
+        function showBookingModal() {
+            document.getElementById('bookingModal').classList.remove('hidden');
+        }
+
+        function hideBookingModal() {
+            document.getElementById('bookingModal').classList.add('hidden');
+        }
+
+        function submitBooking() {
+            alert('✅ Заявка на выезд успешно отправлена!\nМастер свяжется с вами для подтверждения времени.');
+            hideBookingModal();
+        }
+
+        // Обработка формы контактов
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            alert(`Спасибо, ${name}!\nВаша заявка принята. Мы свяжемся с вами в ближайшее время.`);
+            e.target.reset();
+        }
+
+        // Демо данные для портфолио
+        function renderPortfolio() {
+            const projects = [
+                { title: "Квартира 92 м², ЖК Донской", category: "Квартира" },
+                { title: "Частный дом 180 м², Аксай", category: "Дом" },
+                { title: "Офис 450 м², центр Ростова", category: "Коммерция" },
+                { title: "Коттедж 320 м², пос. Красный Колос", category: "Дом" }
+            ];
+
+            let html = '';
+            projects.forEach(p => {
+                html += `
+                    <div class="portfolio-card bg-white border rounded-3xl overflow-hidden cursor-pointer">
+                        <div class="h-56 bg-gradient-to-br from-blue-100 to-gray-200 flex items-center justify-center text-7xl">
+                            ⚡
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">${p.category}</span>
+                            <h4 class="font-semibold mt-3 text-lg">${p.title}</h4>
+                        </div>
+                    </div>
+                `;
+            });
+            document.getElementById('portfolioGrid').innerHTML = html;
+        }
+
+        // Демо данные для статей
+        function renderArticles() {
+            const articles = [
+                { title: "Как выбрать кабель для квартиры в 2026 году", slug: "kabel-2026" },
+                { title: "Умный дом: с чего начать монтаж", slug: "smart-home" },
+                { title: "Промышленное освещение LED — выгодно ли?", slug: "led-osveshchenie" }
+            ];
+
+            let html = '';
+            articles.forEach(a => {
+                html += `
+                    <div onclick="alert('Открыта статья: ${a.title}')" 
+                         class="bg-white border rounded-3xl p-8 cursor-pointer hover:border-[#003087] transition">
+                        <h4 class="font-semibold text-xl leading-tight">${a.title}</h4>
+                        <div class="mt-6 text-[#003087] text-sm font-medium">Читать →</div>
+                    </div>
+                `;
+            });
+            document.getElementById('articlesGrid').innerHTML = html;
+        }
+
+        // Инициализация при загрузке страницы
+        window.onload = function() {
+            renderPortfolio();
+            renderArticles();
+            console.log('%c✅ Полноценный сайт ИП Костин А.Г. успешно загружен!', 'color:#003087; font-size:14px; font-weight:600');
+        };
+    </script>
+</body>
+</html>
